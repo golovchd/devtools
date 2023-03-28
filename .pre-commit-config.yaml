@@ -1,0 +1,7 @@
+default_stages: [commit]
+repos:
+  - repo: https://github.com/jumanjihouse/pre-commit-hook-yamlfmt
+    rev: 0.2.2
+    hooks:
+      - id: yamlfmt
+        args: [--implicit_start, --offset=2, --preserve-quotes, --mapping=2, --sequence=4]
