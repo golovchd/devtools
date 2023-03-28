@@ -1,6 +1,6 @@
   - id: check-lines-count
     name: Check Number of Lines
     description: Check that number of lines do not exceed max-lines.
-    entry: ./pre_commits/line_count_check.py
+    entry: check-lines-count
     language: python
     stages: [commit, push, manual]
