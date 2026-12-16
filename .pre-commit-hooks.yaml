@@ -12,3 +12,10 @@
   language: script
   stages: [pre-commit, pre-push, manual]
   files: \.ya?ml$
+- id: helm-template-kubeconform
+  name: Build Helm Charts dependencies
+  description: Render Helm charts and validate with kubeconform
+  entry: pre_commits/validate-helm.sh
+  language: script
+  stages: [pre-commit, pre-push, manual]
+  files: \.ya?ml$
