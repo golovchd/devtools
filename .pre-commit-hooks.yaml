@@ -4,4 +4,11 @@
   description: Check that number of lines do not exceed max-lines.
   entry: check-lines-count
   language: python
-  stages: [commit, push, manual]
+  stages: [pre-commit, pre-push, manual]
+- id: helm-build-dependencies
+  name: Build Helm Charts dependencies
+  description: Running helm build for changed files if they are under Chart dir
+  entry: pre_commits/helm-build-dependencies.sh
+  language: script
+  stages: [pre-commit, pre-push, manual]
+  files: \.ya?ml$
